@@ -98,3 +98,6 @@ Thumbs.db
 *.bak
 *.tmp
 *.temp
+examples/
+.claude/settings.local.json
+.mcp.json

@@ -39,3 +39,13 @@ except ImportError:
       'DatabaseSessionService require sqlalchemy>=2.0, please ensure it is'
       ' installed correctly.'
   )
+
+try:
+  from .turso_session_service import TursoSessionService
+
+  __all__.append('TursoSessionService')
+except ImportError:
+  logger.debug(
+      'TursoSessionService requires sqlalchemy-libsql, please ensure it is'
+      ' installed correctly.'
+  )
